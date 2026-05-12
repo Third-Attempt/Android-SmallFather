@@ -1,0 +1,12 @@
+torch
+torchaudio
+librosa
+numpy
+matplotlib
+seaborn
+scikit-learn
+openai-whisper
+soundfile
+kagglehub
+tqdm
+pandas
